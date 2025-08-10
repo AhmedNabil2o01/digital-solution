@@ -1,0 +1,290 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #111827; /* خلفية داكنة */
+  color: #f1f1f1; /* لون النص الأساسي */
+}
+
+.navbar {
+  transition: background-color 0.3s ease-in-out;
+  background-color: transparent;
+}
+
+.glass-navbar {
+  background: rgba(20, 20, 30, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+}
+
+.navbar.scrolled {
+  background: rgba(20, 20, 30, 0.9);
+}
+
+.navbar .nav-link {
+  color: #f1f1f1;
+  margin-left: 15px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #00c9ff;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .nav-link.active {
+  color: #00c9ff;
+  font-weight: bold;
+}
+
+
+
+.hero {
+  position: relative;
+  height: 100vh; 
+  background: linear-gradient(to right, #121c33, #1f1c2c); 
+  color: white; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem; 
+  font-weight: bold;
+  text-transform: uppercase; 
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-out;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  animation: fadeIn 3s ease-out;
+}
+
+.hero .btn {
+  font-size: 1rem;
+  padding: 15px 30px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 50px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  color: #fff;
+  border: none;
+}
+
+.hero .btn:hover {
+  background: linear-gradient(to right, #0072ff, #00ccff);
+}
+
+/* تأثير التمرير للنصوص */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+
+/* about section */
+.about-section {
+  background: #111827;
+  position: relative;
+  z-index: 1;
+  padding: 80px 0;
+  color: #f1f1f1;
+}
+
+.custom-bg {
+
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.05;
+  z-index: 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  color: #00c6ff;
+  position: relative;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.section-title::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+  animation: expandLine 1s ease;
+}
+
+@keyframes expandLine {
+  0% { width: 0; opacity: 0; }
+  100% { width: 80px; opacity: 1; }
+}
+
+.img-glow-wrapper {
+  animation: floatImg 5s ease-in-out infinite;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,255,255,0.1);
+}
+
+.glowing-img {
+  border-radius: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.glowing-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0,255,255,0.3);
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  background: #ffffff10;
+}
+
+@keyframes floatImg {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Services */
+.card.service-card {
+  background: #161b22;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  color: #f1f1f1;
+}
+
+.card.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card.service-card h4 {
+  margin-bottom: 15px;
+  color: #00c9ff;
+}
+
+.card.service-card p {
+  color: #ccc;
+}
+
+.btn-serv :hover{
+  box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+
+
+/* contact us */
+
+.contact-section {
+  background-color: #111827; /* داكن مختلف عن السكشنات السابقة */
+  color: #f1f1f1;
+  position: relative;
+  padding: 80px 0;
+}
+
+.contact-form {
+  background: #1f2937; /* غامق لكن مختلف */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.contact-form .form-label {
+  color: #cbd5e1;
+}
+
+.contact-form .form-control {
+  background-color: #0f172a;
+  color: #f1f1f1;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.contact-form .form-control:focus {
+  border-color: #00c6ff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 198, 255, 0.25);
+  background-color: #1e293b;
+}
+
+.btn-submit {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border: none;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+ 
+}
+
+.btn-submit:hover {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+}
+
+
+/* Footer */
+.custom-footer {
+  background: linear-gradient(to right, #111827, #111827, #111827);
+  color: white;
+  padding: 40px 0;
+}
+
+.custom-footer a {
+  color: #00c9ff;
+  transition: 0.3s ease;
+}
+
+.custom-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.custom-footer .btn-outline-light:hover {
+  background-color: #00c9ff;
+  color: #000;
+  border: none;
+}
+
+/* Loader */
+.loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #0d1117;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader-wrapper.loaded {
+  opacity: 0;
+  visibility: hidden;
+}
